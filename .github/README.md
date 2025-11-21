@@ -119,12 +119,3 @@
   </a>
 </p>
 
----
-
-<div align="center">
-  
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=blueviolet)
-  
-*"Data is the new oil, but AI is the new electricity."*
-  
-</div>
