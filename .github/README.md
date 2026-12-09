@@ -8,66 +8,79 @@
 
 ---
 
+
+ 
 ## 🛠️ Technical Skills
 
-### **Programming & Development**
+### **💻 Programming Languages**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
 </p>
 
-### **Data Science & Machine Learning**
+### **🤖 Generative AI, LLMs & AI Agents**
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-0A9396?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-6A4C93?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chroma-5B4BDB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vector_Search-0A9396?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Re--ranking-457B9D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" />
+</p>
+
+### **🧠 Machine Learning & Deep Learning**
+<p>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-4361EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Computer_Vision-7209B7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SHAP-2A9D8F?style=for-the-badge" />
 </p>
 
-### **Generative AI, LLMs & AI Agents**
+### **📊 Data Science, Analytics & Databases**
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-0A9396?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Vector_Databases-6A4C93?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-FFB703?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 </p>
 
-### **Backend, Data Engineering & Deployment**
+### **⚙️ Backend Development & Frameworks**
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+</p>
+
+### **🚀 Software Engineering, DevOps & Tools**
+<p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 </p>
 
-### **Data Visualization & BI**
-<p>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
 
-### **Core Concepts**
-`Machine Learning` `Deep Learning` `NLP` `Generative AI`  
-`Retrieval-Augmented Generation (RAG)` `Agentic AI`  
-`Multi-Agent Systems` `Text-to-SQL` `Semantic Search`  
-`Statistical Analysis` `Data Cleaning` `Feature Engineering`  
-`Model Evaluation` `Data Warehousing` `MLOps`
-
----
 
 ## 📜 Certifications & Professional Development
 
@@ -149,26 +162,13 @@
 
 <p>
   <img src="https://img.shields.io/badge/Arabic-Native-darkgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/English-C1-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/French-B2-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/English-fluent-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/French-fluent-blue?style=for-the-badge" />
 </p>
 
 ---
 
-## 📚 Currently Learning & Exploring
 
-<p>
-  <img src="https://img.shields.io/badge/Advanced_Machine_Learning-FF6B6B?style=flat" />
-  <img src="https://img.shields.io/badge/LLM_Engineering-412991?style=flat" />
-  <img src="https://img.shields.io/badge/AI_Agents_&_Multi_Agent_Systems-6A4C93?style=flat" />
-  <img src="https://img.shields.io/badge/RAG_Optimization-0A9396?style=flat" />
-  <img src="https://img.shields.io/badge/MLOps_&_Model_Deployment-2496ED?style=flat" />
-  <img src="https://img.shields.io/badge/Cloud_Computing-4ECDC4?style=flat" />
-  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat" />
-</p>
-
-
----
 
 ## 📫 Let's Connect
 
