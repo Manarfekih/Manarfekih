@@ -86,48 +86,48 @@
 
 ### **☁️ Microsoft & Cloud**
 <p>
-  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />**Azure AI Fundamentals (AI-900)**
+  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />Azure AI Fundamentals (AI-900)
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />**Azure Data Fundamentals**
+  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />Azure Data Fundamentals
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />**Microsoft Azure AI Application and Agent Developer Associate**
+  <img src="https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />Microsoft Azure AI Application and Agent Developer Associate
 </p>
 
 ### **🧠 NVIDIA – Deep Learning & Generative AI**
 <p>
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />**Fundamentals of Deep Learning**
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />Fundamentals of Deep Learning
 </p>
 <p>
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />**Generative AI with Diffusion Models**
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />Generative AI with Diffusion Models
 </p>
 
 ### **🤖 AI & Data Science**
 <p>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />**Oracle Cloud Infrastructure AI Foundations**
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />Oracle Cloud Infrastructure AI Foundations
 </p>
 <p>
-  <img src="https://img.shields.io/badge/IBM-054ADA?style=for-the-badge&logo=ibm&logoColor=white" />**Data Science Orientation**
+  <img src="https://img.shields.io/badge/IBM-054ADA?style=for-the-badge&logo=ibm&logoColor=white" />Data Science Orientation
 </p>
 <p>
-  <img src="https://img.shields.io/badge/DataCamp-03EF62?style=for-the-badge&logo=datacamp&logoColor=white" />**Data Cleaning and Preprocessing with Pandas**
+  <img src="https://img.shields.io/badge/DataCamp-03EF62?style=for-the-badge&logo=datacamp&logoColor=white" />Data Cleaning and Preprocessing with Pandas
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Certiport-005A9C?style=for-the-badge" />**Python IT Specialist**
+  <img src="https://img.shields.io/badge/Certiport-005A9C?style=for-the-badge" />Python IT Specialist
 </p>
 
 ### **📊 Data Analytics & Business Intelligence**
 <p>
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-F2C811?style=for-the-badge&logo=microsoft&logoColor=black" />**Power BI and Microsoft Fabric**
+  <img src="https://img.shields.io/badge/Microsoft_Fabric-F2C811?style=for-the-badge&logo=microsoft&logoColor=black" />Power BI and Microsoft Fabric
 </p>
 
 ### **⚡ Professional Development**
 <p>
-  <img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge" />**Scrum Fundamentals**
+  <img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge" />Scrum Fundamentals
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Udacity-02B3E4?style=for-the-badge&logo=udacity&logoColor=white" />**Introduction to AI & Generative AI**
+  <img src="https://img.shields.io/badge/Udacity-02B3E4?style=for-the-badge&logo=udacity&logoColor=white" />Introduction to AI & Generative AI
 </p>
 
 ---
