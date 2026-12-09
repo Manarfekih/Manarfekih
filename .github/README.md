@@ -102,7 +102,9 @@
 <p>
   <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />Generative AI with Diffusion Models
 </p>
-
+<p>
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />Transformer-Based NLP
+</p>
 ### **🤖 AI & Data Science**
 <p>
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />Oracle Cloud Infrastructure AI Foundations
